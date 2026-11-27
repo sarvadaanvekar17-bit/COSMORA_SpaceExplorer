@@ -16,6 +16,30 @@ Discover planets, explore distant galaxies, learn about historic space missions 
 
 ---
 
+## 📸 Project Screenshots
+
+<div align="center">
+
+### 🏠 COSMORA Homepage
+
+<img src="homepage.png" width="100%" alt="COSMORA Homepage"/>
+
+### 🪐 Planet Explorer
+
+<img src="planets.png" width="100%" alt="COSMORA Planet Explorer"/>
+
+### 🌌 Galaxy Discovery
+
+<img src="galaxies.png" width="100%" alt="COSMORA Galaxy Discovery"/>
+
+### 🚀 Space Missions
+
+<img src="missions.png" width="100%" alt="COSMORA Space Missions"/>
+
+</div>
+
+
+
 ## 🌠 About The Project
 
 **COSMORA – Space Explorer** is an interactive space exploration website designed to make learning about the universe engaging and visually immersive.
