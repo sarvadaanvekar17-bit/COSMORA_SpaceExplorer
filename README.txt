@@ -1,79 +1,85 @@
-# 🌌 COSMORA – Explore Beyond the Stars
 
-**An Interactive Space Exploration Platform**
+<div align="center">
 
-> Journey through planets, discover distant galaxies, explore space missions, and uncover the mysteries of our universe.
+# 🌌 COSMORA
+### EXPLORE BEYOND THE STARS
 
-COSMORA is a visually immersive and interactive frontend web project designed to make space exploration engaging, educational, and accessible to everyone.
+**An Interactive Space Exploration Experience**
 
-Built with a futuristic cosmic design, smooth animations, interactive elements, and responsive layouts, COSMORA offers users a digital journey through the wonders of space.
+Discover planets, explore distant galaxies, learn about historic space missions and uncover the mysteries of the universe.
+
+<br/>
+
+[🚀 Explore COSMORA](https://cosmoraspaceexplorer.vercel.app/)
+
+</div>
 
 ---
 
-## 🚀 Project Overview
+## 🌠 About The Project
 
-COSMORA brings the universe closer through an interactive digital experience.
+**COSMORA – Space Explorer** is an interactive space exploration website designed to make learning about the universe engaging and visually immersive.
 
-Users can explore the eight planets of our solar system, discover beautiful astronomical objects, learn about historic space missions, and uncover fascinating facts about the universe.
+The platform brings together astronomy-inspired content, interactive elements, animated backgrounds and a futuristic interface to create an enjoyable digital journey through space.
 
-The project focuses on combining creative UI/UX design with practical frontend development concepts.
+## ✨ Features
 
-## ✨ Key Features
-
-### 🪐 Solar System Explorer
-- Explore all eight planets.
-- View planetary information and interesting facts.
-- Interactive planet cards.
-- Animated solar system visualization.
+### 🪐 Planet Explorer
+- Explore all eight planets of our solar system.
+- Discover planetary information and interesting facts.
+- Interactive planet cards and visualizations.
 - Detailed planetary information.
 
-### 🌠 Galaxy Discovery
-- Explore galaxies, nebulae, and star clusters.
-- Beautiful astronomical image gallery.
+### 🌌 Galaxy Discovery
+- Explore galaxies, nebulae and star clusters.
+- Astronomical image gallery.
 - Search and category filtering.
 - Interactive image previews.
 
 ### 🚀 Space Missions
-- Discover famous space missions.
-- Explore Apollo 11, Voyager 1, James Webb Space Telescope, Perseverance Rover, and Artemis.
-- Mission descriptions and important details.
-- Interactive mission cards.
+Discover famous space missions, including:
+- Apollo 11
+- Voyager 1
+- James Webb Space Telescope
+- Perseverance Rover
+- Artemis
 
-### 🌌 Cosmic Facts
+Explore mission descriptions and important details through interactive cards.
+
+### 🌟 Cosmic Facts
 - Discover fascinating facts about space.
-- Random fact generator.
+- Random space fact generator.
 - Interactive information cards.
 
-### 🎨 Modern User Interface
-- Futuristic Cosmic Noir theme.
-- Deep navy, purple, and electric blue color palette.
-- Animated backgrounds and glowing effects.
+### 🎨 Visual Experience
+- Futuristic Cosmic Noir design.
+- Animated starfield background.
+- Floating planetary visual effects.
 - Glassmorphism elements.
 - Smooth scrolling and hover transitions.
+- Deep navy, purple and electric blue color palette.
 
-### 📱 Responsive Experience
-- Desktop, tablet, and mobile-friendly layouts.
+### 📱 Responsive Design
+- Desktop, tablet and mobile-friendly layouts.
 - Responsive navigation.
 - Flexible image galleries.
-- Touch-friendly interactive elements.
-
----
+- Touch-friendly interactions.
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Website structure |
-| CSS3 | Styling, animations and responsive layouts |
-| JavaScript | Interactive functionality and DOM manipulation |
-| Bootstrap 5 | Responsive components and layout |
-| NASA Open APIs | Astronomical images and information |
+| CSS3 | Styling, animations and responsive design |
+| JavaScript | DOM manipulation and interactivity |
+| Bootstrap 5 | Responsive components and layouts |
+| NASA Open APIs | Astronomical content and information |
 | Google Fonts | Typography |
 | Lucide Icons | Interface icons |
 
 ## 🎨 Design System
 
-**Theme:** Cosmic Noir
+**Design Theme:** Cosmic Noir
 
 | Element | Color |
 |---|---|
@@ -84,80 +90,83 @@ The project focuses on combining creative UI/UX design with practical frontend d
 | Secondary Accent | `#42C6FF` |
 | Highlight | `#E2C5FF` |
 
-**Typography:**
+**Typography**
 - Space Grotesk – Headings
 - Inter – Body text
 
 ## 📂 Project Structure
 
 ```text
-COSMORA/
+COSMORA_SpaceExplorer/
+│
+├── assets/
 │
 ├── index.html
+├── about.html
 ├── planets.html
 ├── galaxies.html
 ├── missions.html
-├── about.html
+├── facts.html
 │
-├── css/
-│   └── style.css
+├── style.css
 │
-├── js/
-│   ├── main.js
-│   ├── planets.js
-│   ├── galaxies.js
-│   └── missions.js
+├── data.js
+├── main.js
+├── planets.js
+├── galaxies.js
+├── missions.js
+├── facts.js
+├── starfield.js
 │
-└── assets/
-    ├── images/
-    └── icons/
+└── README.txt
 ```
 
-## ⚙️ Getting Started
+## 🚀 Getting Started
 
-Follow these steps to run COSMORA locally.
+Run COSMORA locally using the following steps.
 
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sarvadaanvekar17-bit/COSMORA_SpaceExplorer.git
 ```
 
-**2. Navigate to the project folder**
+**2. Navigate to the project directory**
 
 ```bash
-cd COSMORA
+cd COSMORA_SpaceExplorer
 ```
 
 **3. Open the project**
 
-Open `index.html` in your browser or use the Live Server extension in Visual Studio Code.
+Open `index.html` using your browser or the Live Server extension in Visual Studio Code.
 
 **4. Explore the universe!**
 
-Navigate through the website and explore its interactive features.
+Navigate through the different sections and discover the interactive space experience.
 
 ## 🌍 API Integration
 
-COSMORA can use NASA's Open APIs to access real astronomical content.
+COSMORA includes NASA Open APIs as part of its astronomy-focused content and API integration approach.
 
-- NASA API Portal: https://api.nasa.gov/
-- NASA Astronomy Picture of the Day (APOD): https://apod.nasa.gov/apod/astropix.html
+Explore:
+- [NASA API Portal](https://api.nasa.gov/)
+- [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html)
 
-An API key may be required for certain endpoints. Follow NASA's usage guidelines and keep API credentials out of public repositories.
+API availability and credentials depend on the endpoint being used.
 
-## 🎯 Project Objectives
+## 🎯 What I Learned
 
-This project is designed to strengthen practical frontend development skills, including:
+Through this project, I explored and practised:
 
 - Semantic HTML and website structuring.
-- CSS layouts using Flexbox and Grid.
+- CSS Flexbox and Grid.
 - Responsive web design.
 - JavaScript DOM manipulation.
 - Event handling and interactive components.
 - Working with external APIs.
 - Dynamic content rendering.
-- UI/UX design and animation techniques.
+- CSS animations and visual effects.
 - Git and GitHub version control.
 
 ## 🔮 Future Enhancements
@@ -167,17 +176,28 @@ This project is designed to strengthen practical frontend development skills, in
 - More detailed astronomical datasets.
 - Personalized space discovery collections.
 - Space quiz and knowledge challenges.
-- Advanced real-time astronomical data.
+- Additional real-time astronomical information.
 
 ## 👩‍💻 Developer
 
 **Sarvada Anvekar**
 
-Frontend Developer | Full Stack Developer
+Computer Science Engineering | Aspiring Full Stack Developer
 
-This project is part of my frontend development portfolio, created to explore modern web design, interactive experiences, and practical JavaScript development.
+[GitHub](https://github.com/sarvadaanvekar17-bit) • [LinkedIn](https://www.linkedin.com/in/sarvada-anvekar-2879b1274)
 
-## ⭐ Support
+---
+
+<div align="center">
+
+### 🌌 COSMORA — Explore Beyond the Stars.
+
+*Bringing the wonders of the universe closer through code.*
+
+⭐ If you enjoyed exploring COSMORA, consider starring this repository!
+
+</div>
+
 
 If you find COSMORA interesting, consider giving the repository a star on GitHub!
 
